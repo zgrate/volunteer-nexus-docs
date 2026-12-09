@@ -10,6 +10,14 @@ services:
     ports:
       # 3200, żeby nie kolidować z podglądem na żywo (docs-dev albo npm start, port 3100)
       - "${DOCS_PORT:-3200}:80"
+    environment:
+      DOCS_AUTH_USER: ${DOCS_AUTH_USER:?ustaw DOCS_AUTH_USER w doc-writer/.env}
+      DOCS_AUTH_PASSWD: ${DOCS_AUTH_PASSWD:?ustaw DOCS_AUTH_PASSWD w doc-writer/.env}
+    # Login do strony (auth_basic w nginx.conf); {PLAIN}, bo hasło i tak leży jawnie w .env
+    command:
+      - sh
+      - -c
+      - printf '%s:{PLAIN}%s\n' "$$DOCS_AUTH_USER" "$$DOCS_AUTH_PASSWD" > /etc/nginx/htpasswd && exec nginx -g 'daemon off;'
     depends_on: [remark42]
     restart: unless-stopped
 
@@ -32,6 +40,21 @@ services:
       - "${DOCS_DEV_PORT:-3100}:3100"
     depends_on: [remark42]
 
+  # Eksport, czyszczenie i import komentarzy: docker compose run --rm comments export|cleanup|import <plik>
+  comments:
+    profiles: [tools]
+    image: node:22-alpine
+    # Użytkownik node (uid 1000), żeby pliki JSON na hoście nie należały do roota
+    user: node
+    working_dir: /app
+    entrypoint: ["node", "scripts/comments.mjs"]
+    environment:
+      COMMENTS_URL: http://remark42:8080
+      REMARK42_ADMIN_PASSWD: ${REMARK42_ADMIN_PASSWD:-}
+    volumes:
+      - ./:/app
+    depends_on: [remark42]
+
   # Silnik komentarzy, dostępny tylko przez /comments/ na docs albo docs-dev
   remark42:
     image: ghcr.io/umputun/remark42:v1.18.0
@@ -40,8 +63,8 @@ services:
       SITE: nexus-docs
       SECRET: ${REMARK42_SECRET:?ustaw REMARK42_SECRET w doc-writer/.env}
       AUTH_ANON: "true"
-      # Basic auth admin:hasło dla API admina (usuwanie komentarzy przez AI); puste = wyłączone. nginx blokuje je z zewnątrz
-      ADMIN_PASSWD: ${REMARK42_ADMIN_PASSWD:-}
+      # Hasło API administracyjnego (eksport, import, czyszczenie komentarzy: scripts/comments.mjs; usuwanie przez AI)
+      ADMIN_PASSWD: ${REMARK42_ADMIN_PASSWD:?ustaw REMARK42_ADMIN_PASSWD w doc-writer/.env}
       # nginx i serwer deweloperski łączą się z sieci Dockera; tylko one mogą ustawiać nagłówki przekazania
       TRUSTED_PROXY: 172.16.0.0/12
     volumes:

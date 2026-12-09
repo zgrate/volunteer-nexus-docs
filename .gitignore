@@ -21,3 +21,6 @@ yarn-error.log*
 
 # Sekrety komentarzy (Remark42)
 .env
+
+# Kopie komentarzy sprzed czyszczenia i importu
+/comments-backup-*.json
