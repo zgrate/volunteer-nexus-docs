@@ -16,7 +16,7 @@ Ustawienia wydarzenia decydują o tym, jak działa jedno wydarzenie: jego dane, 
 - Każde wydarzenie ma własne ustawienia. Zmiana w jednym wydarzeniu nie wpływa na inne.
 - Wydarzenie tworzy i ustawia administrator.
 - Wydarzenie decyduje, czy i do kiedy przyjmuje aplikacje wolontariackie, kto może aplikować i do ilu działów naraz.
-- Wydarzenie wybiera sposób przyznawania benefitów: benefity oparte na karcie godzin, benefity oparte na poziomach albo brak deklaracji godzin.
+- Wydarzenie wybiera sposób przyznawania benefitów: benefity oparte na karcie godzin, benefity oparte na deklarowanym poziomie albo brak deklaracji godzin.
 - Wydarzenie wybiera moduły, z których korzysta.
 - Terminy wydarzenia zamykają czynności wolontariuszy, a nie organizatorów: po terminie organizator nadal może wprowadzić zmianę za osobę.
 - Wydarzenie ustala okno planowania zmian, w którym musi się mieścić każda zmiana.
@@ -87,7 +87,7 @@ Wydarzenie wybiera sposób przyznawania benefitów. Możliwości przedstawia tab
 | Sposób przyznawania benefitów | Co osoba podaje w aplikacji | Opis |
 | --- | --- | --- |
 | Benefity oparte na karcie godzin | Zadeklarowane godziny, osobno dla każdego działu | [Benefity oparte na karcie godzin](../benefity/benefity-oparte-na-karcie-godzin.md) |
-| Benefity oparte na poziomach | Poziom benefitów – dla każdego działu osobno albo jeden dla całego wydarzenia | [Poziomy benefitów](../benefity/poziomy-benefitow.md) |
+| Benefity oparte na deklarowanym poziomie | Poziom benefitów – dla każdego działu osobno albo jeden dla całego wydarzenia | [Benefity oparte na deklarowanym poziomie](../benefity/benefity-oparte-na-deklarowanym-poziomie.md) |
 | Bez deklaracji godzin | Nic; punkty pochodzą tylko z korekty punktów | – |
 
 *Tabela 3. Sposoby przyznawania benefitów*
@@ -97,9 +97,10 @@ Karta Godzin jest osobnym modułem wydarzenia, który wydarzenie włącza niezal
 Administrator ustawia:
 
 - listę benefitów i ich koszt w punktach,
-- przy benefitach opartych na poziomach – listę poziomów benefitów, wspólną dla wydarzenia,
-- przy benefitach opartych na poziomach – czy osoba wybiera poziom dla każdego działu osobno, czy jeden dla całego wydarzenia,
-- przy benefitach opartych na poziomach – czy osoby widzą listę wszystkich poziomów,
+- przy benefitach opartych na deklarowanym poziomie – listę poziomów benefitów, wspólną dla wydarzenia, z wymaganymi godzinami każdego poziomu,
+- przy benefitach opartych na deklarowanym poziomie – czy osoba deklaruje poziom dla każdego działu osobno, czy jeden dla całego wydarzenia; od tego zależy też, czy wymagane godziny dotyczą działu, czy całego wydarzenia,
+- przy benefitach opartych na deklarowanym poziomie – czy poziom daje stały zestaw benefitów, czy punkty,
+- przy benefitach opartych na deklarowanym poziomie – czy osoby widzą listę wszystkich poziomów,
 - przy benefitach opartych na karcie godzin – ile punktów daje zadeklarowana godzina przed wydarzeniem, w jego trakcie i po nim,
 - przy benefitach opartych na karcie godzin – największą liczbę godzin, jaką osoba może zadeklarować w każdym z tych trzech etapów,
 - przy benefitach opartych na karcie godzin – chwilę, w której kończy się etap „przed wydarzeniem”, i chwilę, w której zaczyna się etap „po wydarzeniu”,
@@ -177,7 +178,7 @@ Wymianę danych opisuje strona [Foxcons](../integracje-zewnetrzne/foxcons.md), a
 - TODO(pytanie): jak ma działać limit działów, do których może aplikować jedna osoba? W wersji 1 takiego ustawienia nie ma: osoba aplikuje do dowolnej liczby działów.
 - TODO(pytanie): jak ma działać wybór przy aplikacji czekającej na dział główny? W wersji 1 nie ma działu głównego ani stanu „Czeka na dział główny”, więc ustawienie nie istnieje.
 - TODO(pytanie): jak ustawia się termin wyłączenia osoby w wydarzeniu – jako datę, czy jako liczbę dni po zakończeniu wydarzenia? W wersji 1 system nie wyłącza osób w wydarzeniu i nie ma takiego terminu.
-- TODO(pytanie): czy moduł „Deklaracja godzin” jest nadal potrzebny? Deklarację godzin w aplikacji włącza wybór benefitów opartych na karcie godzin, a przy benefitach opartych na poziomach osoba nie deklaruje godzin. W wersji 1 deklaracja godzin i karta godzin to dwa niezależne przełączniki, a poziomy benefitów działają zawsze.
+- TODO(pytanie): czy moduł „Deklaracja godzin” jest nadal potrzebny? Deklarację godzin w aplikacji włącza wybór benefitów opartych na karcie godzin, a przy benefitach opartych na deklarowanym poziomie godziny wynikają z poziomu. W wersji 1 deklaracja godzin i karta godzin to dwa niezależne przełączniki, a poziomy benefitów działają zawsze.
 - TODO(pytanie): jak wydarzenie wybiera kroki listy kontrolnej? W wersji 1 lista jest stała; wydarzenie wpływa tylko na krok umowy, wskazując wymaganą grupę umów.
 - TODO(pytanie): czy ustawienie „nieznany adres e-mail może założyć konto przez samo logowanie” należy do wydarzenia, skoro konto jest wspólne dla wszystkich wydarzeń? W wersji 1 jest ustawieniem wydarzenia i działa dla logowania rozpoczętego z tego wydarzenia.
 - TODO(pytanie): czy potrzebne są osobno „otwarte na aplikacje”, „aplikacja bez konta” i „aplikacja osoby zalogowanej”? W wersji 1 są cztery przełączniki, które częściowo się pokrywają: widoczność wydarzenia przy wyborze, całkowite wyłączenie aplikowania oraz zgoda osobno dla osób bez konta i zalogowanych.

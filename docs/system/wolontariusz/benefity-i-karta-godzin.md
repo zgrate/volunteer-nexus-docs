@@ -32,7 +32,7 @@ To, które części wolontariusz widzi, zależy od sposobu przyznawania benefit�
 | Ustawienie wydarzenia | Co widzi wolontariusz |
 | --- | --- |
 | Benefity oparte na karcie godzin | Punkty i benefity, deklarację godzin |
-| Benefity oparte na poziomach | Punkty i benefity, swój poziom i listę poziomów |
+| Benefity oparte na deklarowanym poziomie | Swój poziom z wymaganymi godzinami i listę poziomów; stały zestaw benefitów albo punkty i benefity, zależnie od ustawienia wydarzenia |
 | Brak deklaracji i liczenia godzin | Punkty i benefity |
 | Włączony moduł karty godzin, przy każdym sposobie przyznawania benefitów | Dodatkowo kartę godzin z godzinami zaplanowanymi i przepracowanymi |
 
@@ -63,7 +63,7 @@ Zatwierdzenie wyboru zalicza krok „wybór benefitów” na liście kontrolnej 
 
 ## Poziom
 
-Wolontariusz widzi poziom, który wybrał w aplikacji albo który przypisał mu organizator, razem z opisem, wymaganiem i liczbą punktów. Widzi też listę wszystkich poziomów wydarzenia, o ile wydarzenie jej nie ukryło. Zasady opisuje strona [Poziomy benefitów](../benefity/poziomy-benefitow.md).
+Wolontariusz widzi poziom, który zadeklarował w aplikacji albo który przypisał mu organizator, razem z opisem, wymaganymi godzinami oraz stałym zestawem benefitów albo liczbą punktów. Przy stałym zestawie nie wybiera benefitów – widzi zestaw swojego poziomu. Widzi też listę wszystkich poziomów wydarzenia, o ile wydarzenie jej nie ukryło. Zasady opisuje strona [Benefity oparte na deklarowanym poziomie](../benefity/benefity-oparte-na-deklarowanym-poziomie.md).
 
 ## Deklaracja godzin
 
@@ -81,11 +81,11 @@ Karta godzin pokazuje wolontariuszowi:
 - sumę godzin zadeklarowanych i przepracowanych w całym wydarzeniu,
 - listę wpisów przepracowanych godzin: datę, dział, zespół, liczbę godzin i notatkę organizatora.
 
-Godziny zadeklarowane i ich porównanie z pozostałymi karta godzin pokazuje tylko przy benefitach opartych na karcie godzin.
+Godziny zadeklarowane i ich porównanie z pozostałymi karta godzin pokazuje przy benefitach opartych na karcie godzin oraz przy benefitach opartych na deklarowanym poziomie – wtedy godzinami zadeklarowanymi są wymagane godziny poziomu.
 
 Wolontariusz sam niczego w karcie godzin nie zmienia. Gdy wpis jest błędny albo go brakuje, wysyła zgłoszenie poprawki: przy wpisie zgłasza błąd, a brakujący wpis proponuje (zob. [Karta godzin](../benefity/karta-godzin.md#zgłoszenie-poprawki)).
 
-Godziny wynikające ze zmian, do których wolontariusz jest przydzielony, opisuje strona [Benefity oparte na godzinach przydziału](../benefity/godziny-przydzialu.md), a same zmiany – strona [Moje zmiany](moje-zmiany.md).
+Godziny wynikające ze zmian, do których wolontariusz jest przydzielony, opisuje strona [Karta godzin](../benefity/karta-godzin.md#godziny-zaplanowane), a same zmiany – strona [Moje zmiany](moje-zmiany.md).
 
 ## Zmiany wprowadzone przez organizatora
 

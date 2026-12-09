@@ -12,6 +12,8 @@ Kolumna „Nie używamy” przeniesiona ze słownika.
 | niedostępność | niedyspozycyjność | w interfejsie występują oba warianty |
 | świadczenie | benefit | |
 | osoba zarządzająca zmianami (działu), planujący, organizator (przy planowaniu zmian) | operator zmian | osoba z uprawnieniem „zarządzanie zmianami działu” |
+| godziny przydziału, benefity oparte na godzinach przydziału | karta godzin, benefity oparte na karcie godzin | to ta sama rzecz |
+| benefity oparte na poziomach | benefity oparte na deklarowanym poziomie | |
 
 ## Nazwy w kodzie
 
@@ -100,7 +102,7 @@ Kolumna „Nie używamy” przeniesiona ze słownika.
 | korekta punktów | `VolunteerEventBenefits.manual_points_adjustment` |
 | prośba o zmianę deklaracji | w v1 nie ma |
 | benefity oparte na karcie godzin | `Event.is_extended_hours_system_enabled` |
-| benefity oparte na poziomach | `EventBenefitLevel`; w v1 poziomy działają zawsze |
+| benefity oparte na deklarowanym poziomie | `EventBenefitLevel`; w v1 poziomy działają zawsze, dają tylko punkty, a wymaganie poziomu jest tekstem; stałego zestawu benefitów ani wymaganych godzin nie ma |
 | szablon dokumentu | `DocumentTemplate` |
 | wygenerowany dokument | `GeneratedDocument` |
 | notatka | `Note` |

@@ -42,7 +42,7 @@ Dane zmiany przedstawia tabela 1.
 
 Osoba, która nie ma jeszcze żadnego przydziału, widzi informację, że nie ma zmian w wydarzeniu albo w wybranym dniu.
 
-Osoba widzi też sumę swoich godzin zaplanowanych, a gdy wydarzenie korzysta z deklaracji godzin – porównanie z godzinami zadeklarowanymi (zob. [Benefity oparte na godzinach przydziału](../benefity/godziny-przydzialu.md)).
+Osoba widzi też sumę swoich godzin zaplanowanych, a gdy wydarzenie korzysta z deklaracji godzin albo poziomu – porównanie z godzinami zadeklarowanymi (zob. [Karta godzin](../benefity/karta-godzin.md#godziny-zaplanowane)).
 
 Plan zmian jest widoczny, gdy wydarzenie włączyło moduł „Plan zmian dla wolontariuszy” (zob. [Ustawienia wydarzenia](../administrator/ustawienia-wydarzenia.md#moduły)). To, czy osoba widzi wszystkie zmiany wydarzenia i obsadę każdego stanowiska, zależy od jej uprawnień (zob. [Uprawnienia i role](../administrator/uprawnienia-i-role.md)).
 

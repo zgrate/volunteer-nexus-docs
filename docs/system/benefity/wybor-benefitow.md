@@ -11,6 +11,8 @@ Szkic zebrany z ustaleń ze stron „Profil wolontariusza” oraz „Rodzaje pow
 
 Wybór benefitów to czynność, w której wolontariusz wymienia swoje punkty na benefity z listy wydarzenia. Ta strona opisuje, czym jest benefit na liście, kto go widzi, kiedy i jak wolontariusz wybiera oraz co może zmienić organizator.
 
+Wyboru nie ma, gdy wydarzenie przyznaje benefity oparte na deklarowanym poziomie ze stałym zestawem benefitów: osoba dostaje wtedy zestaw swojego poziomu (zob. [Benefity oparte na deklarowanym poziomie](benefity-oparte-na-deklarowanym-poziomie.md)).
+
 ## Założenia
 
 - Wydarzenie ma własną listę benefitów. Każdy benefit ma koszt w punktach.
@@ -46,7 +48,7 @@ Wolontariusz widzi na liście benefit, który jest oznaczony jako widoczny i kt�
 - tylko dla stałych członków organizacji,
 - najmniejsza liczba wydarzeń, w których osoba uczestniczy,
 - tylko dla osób, które należą do działu trwającego wydarzenia,
-- tylko dla wybranych poziomów – benefit widzi osoba, która ma jeden z nich (zob. [Poziomy benefitów](poziomy-benefitow.md)).
+- tylko dla wybranych poziomów – benefit widzi osoba, która ma jeden z nich (zob. [Benefity oparte na deklarowanym poziomie](benefity-oparte-na-deklarowanym-poziomie.md#benefity-z-poziomu)).
 
 Benefit bez warunków widzą wszyscy wolontariusze wydarzenia. Benefit już wybrany albo przyznany wolontariusz widzi zawsze.
 

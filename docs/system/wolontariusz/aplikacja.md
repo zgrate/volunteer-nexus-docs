@@ -75,7 +75,7 @@ Pytanie wspólne dla kilku wybranych działów pojawia się raz. Osobie zalogowa
 W formularzu osoba określa, ile zamierza pracować. Wydarzenie może nie korzystać z deklaracji ani z liczenia godzin – wtedy formularz nie ma tego kroku. W pozostałych przypadkach wydarzenie korzysta z jednego z dwóch sposobów przyznawania benefitów:
 
 - benefity oparte na karcie godzin – osoba deklaruje godziny osobno dla każdego działu, do którego aplikuje, w podziale na czas przed wydarzeniem, w jego trakcie i po nim; zasady opisuje strona [Benefity oparte na karcie godzin](../benefity/benefity-oparte-na-karcie-godzin.md),
-- benefity oparte na poziomach – osoba wybiera jeden z poziomów zdefiniowanych z góry, osobno dla każdego działu albo jeden dla całego wydarzenia, zależnie od ustawienia wydarzenia; lista poziomów jest wspólna dla wydarzenia; zasady opisuje strona [Poziomy benefitów](../benefity/poziomy-benefitow.md).
+- benefity oparte na deklarowanym poziomie – osoba deklaruje jeden z poziomów zdefiniowanych z góry, osobno dla każdego działu albo jeden dla całego wydarzenia, zależnie od ustawienia wydarzenia; poziom daje stały zestaw benefitów albo punkty i wyznacza godziny, które osoba musi przepracować; zasady opisuje strona [Benefity oparte na deklarowanym poziomie](../benefity/benefity-oparte-na-deklarowanym-poziomie.md).
 
 Po akceptacji aplikacji osoba nie zmienia już sama deklaracji ani poziomu. O zmianę deklaracji może poprosić w systemie (zob. [Benefity oparte na karcie godzin](../benefity/benefity-oparte-na-karcie-godzin.md#prośba-o-zmianę-deklaracji)).
 

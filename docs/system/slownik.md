@@ -58,8 +58,9 @@ Słownik ma trzy części: pojęcia opisujące wydarzenie i wolontariuszy, któr
 | Przyjazd i wyjazd | Data i godzina, o której osoba pojawia się na wydarzeniu i je opuszcza. Są obowiązkowe; osoba podaje je do końca terminu zgłaszania. Poza tym czasem osoby nie da się przydzielić do zmiany. |
 | Godziny zaplanowane | Suma czasu trwania zmian, do których wolontariusz jest przydzielony. System porównuje je z godzinami zadeklarowanymi i ostrzega przy przekroczeniu. |
 | Przepracowane godziny | Godziny, które wolontariusz faktycznie przepracował dla działu. Wpisuje je organizator; obecność na zmianie nie tworzy ich sama. |
-| Zrealizowana deklaracja | Deklaracja godzin, przy której godzin przepracowanych jest co najmniej tyle, ile zadeklarowanych. System sprawdza to dla każdego działu i zespołu oraz dla całego wydarzenia. |
-| Zadeklarowane godziny | Godziny, które osoba deklaruje w aplikacji wolontariackiej osobno dla każdego działu, w podziale na czas przed wydarzeniem, w jego trakcie i po nim. Po akceptacji aplikacji zmienia je tylko organizator; wolontariusz może poprosić o zmianę w systemie. |
+| Zrealizowana deklaracja | Deklaracja godzin albo poziomu, przy której godzin przepracowanych jest co najmniej tyle, ile zadeklarowanych. System sprawdza to dla każdego działu i zespołu oraz dla całego wydarzenia. |
+| Zadeklarowane godziny | Godziny, które osoba deklaruje w aplikacji wolontariackiej osobno dla każdego działu, w podziale na czas przed wydarzeniem, w jego trakcie i po nim. Przy benefitach opartych na deklarowanym poziomie są to wymagane godziny zadeklarowanego poziomu. Po akceptacji aplikacji zmienia je tylko organizator; wolontariusz może poprosić o zmianę w systemie. |
+| Wymagane godziny | Najmniejsza liczba godzin, które osoba musi przepracować na danym poziomie benefitów: w dziale, dla którego zadeklarowała poziom, albo w całym wydarzeniu, zależnie od ustawienia wydarzenia. |
 | Dyspozytor | Osoba, która w trakcie wydarzenia pilnuje obsady zmian działu i obsługuje zgłoszenia. |
 | Zgłoszenie | Prośba o pomoc w konkretnej sprawie w trakcie wydarzenia, wysłana przez bota zgłoszeń albo wpisana przez dyspozytora. Dyspozytor przydziela do niej osoby. |
 | Zgłaszający | Osoba, która wysłała zgłoszenie. |
@@ -71,11 +72,12 @@ Słownik ma trzy części: pojęcia opisujące wydarzenie i wolontariuszy, któr
 | Anonimizacja | Usunięcie z systemu danych, które pozwalają rozpoznać osobę. Wyłącza konto osoby i usuwa jej aplikacje. |
 | Benefit | Korzyść przysługująca wolontariuszowi. To, które benefity przysługują, zależy od warunków, np. liczby wydarzeń lub przepracowanych godzin. |
 | Punkty | Miara, za którą wolontariusz wybiera benefity w wydarzeniu. |
+| Stały zestaw benefitów | Benefity przypisane do poziomu benefitów, które osoba z tym poziomem dostaje wszystkie, bez wybierania za punkty. |
 | Korekta punktów | Punkty, które organizator dodaje albo odejmuje konkretnej osobie w wydarzeniu, poza punktami z poziomu i z deklaracji godzin. |
 | Prośba o zmianę deklaracji | Prośba wolontariusza do organizatora o zmianę zadeklarowanych godzin po akceptacji aplikacji, wysłana w systemie. |
-| Poziom benefitów | Jeden z poziomów zdefiniowanych z góry dla wydarzenia. Osoba wybiera go w aplikacji wolontariackiej, gdy wydarzenie korzysta z benefitów opartych na poziomach; wybiera go dla działu albo dla całego wydarzenia, zależnie od ustawienia wydarzenia. |
+| Poziom benefitów | Jeden z poziomów zdefiniowanych z góry dla wydarzenia. Daje stały zestaw benefitów albo punkty, zależnie od ustawienia wydarzenia, i wyznacza wymagane godziny. Osoba deklaruje go w aplikacji wolontariackiej, gdy wydarzenie korzysta z benefitów opartych na deklarowanym poziomie; deklaruje go dla działu albo dla całego wydarzenia, zależnie od ustawienia wydarzenia. |
 | Benefity oparte na karcie godzin | Sposób przyznawania benefitów, w którym punkty wynikają z godzin zadeklarowanych przez wolontariusza. |
-| Benefity oparte na poziomach | Sposób przyznawania benefitów, w którym wolontariusz zamiast deklarować godziny wybiera poziom benefitów, a punkty wynikają z poziomu. Karta Godzin działa wtedy niezależnie od benefitów. |
+| Benefity oparte na deklarowanym poziomie | Sposób przyznawania benefitów, w którym wolontariusz zamiast godzin deklaruje poziom benefitów. Poziom daje mu stały zestaw benefitów albo punkty i wyznacza wymagane godziny, które musi przepracować. |
 | Dostęp | Uprawnienie wolontariusza do systemu, konta lub kanału komunikacji. Organizatorzy muszą wiedzieć, kto je ma i komu należy je odebrać. |
 
 ## Pojęcia systemowe
