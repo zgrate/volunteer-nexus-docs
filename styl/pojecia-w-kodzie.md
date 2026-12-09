@@ -14,6 +14,7 @@ Kolumna „Nie używamy” przeniesiona ze słownika.
 | osoba zarządzająca zmianami (działu), planujący, organizator (przy planowaniu zmian) | operator zmian | osoba z uprawnieniem „zarządzanie zmianami działu” |
 | godziny przydziału, benefity oparte na godzinach przydziału | karta godzin, benefity oparte na karcie godzin | to ta sama rzecz |
 | benefity oparte na poziomach | benefity oparte na deklarowanym poziomie | |
+| poziom (przypisywany przez organizatora, `EventBenefitLevel`) | grupa benefitów | „poziom” to tylko poziom deklarowany przez osobę |
 
 ## Nazwy w kodzie
 
@@ -94,15 +95,17 @@ Kolumna „Nie używamy” przeniesiona ze słownika.
 | bot zgłoszeń | `DispatchBot` |
 | ekran Live | frontend, `/live` |
 | benefit | `Benefit` |
-| poziom benefitów | `EventBenefitLevel` |
+| grupa benefitów | `EventBenefitLevel` (w interfejsie v1 „poziom”); przypisanie osoby: `VolunteerEventBenefits.assigned_level`; benefity grupy: `Benefit.levels`; widoczność na liście: `EventBenefitLevel.is_visible_in_global_levels`, `Event.hide_global_levels_list` |
+| poziom benefitów | w v1 nie ma; jego rolę pełnią grupy benefitów z wymaganiem w opisie, np. „Poziom 1: minimum 10 godzin” |
 | Karta Godzin | `WorkedHoursEntry` |
 | przepracowane godziny | `WorkedHoursEntry` |
 | zadeklarowane godziny | `VolunteerEventBenefits.declared_hours_before`, `_during`, `_after`; rozdział na działy przez organizatora: `DeclaredHoursAssignment` |
 | blokada deklaracji | `VolunteerEventBenefits.hours_declaration_locked` |
 | korekta punktów | `VolunteerEventBenefits.manual_points_adjustment` |
+| punkty KC | `VolunteerEventBenefits.total_points`, `used_points`, `available_points`; punkty grupy: `EventBenefitLevel.points_awarded` |
 | prośba o zmianę deklaracji | w v1 nie ma |
 | benefity oparte na karcie godzin | `Event.is_extended_hours_system_enabled` |
-| benefity oparte na deklarowanym poziomie | `EventBenefitLevel`; w v1 poziomy działają zawsze, dają tylko punkty, a wymaganie poziomu jest tekstem; stałego zestawu benefitów ani wymaganych godzin nie ma |
+| benefity oparte na deklarowanym poziomie | w v1 nie ma: osoba nie deklaruje poziomu, organizator przypisuje ją do grupy benefitów (`EventBenefitLevel`); stałego zestawu benefitów ani wymaganych godzin nie ma |
 | szablon dokumentu | `DocumentTemplate` |
 | wygenerowany dokument | `GeneratedDocument` |
 | notatka | `Note` |

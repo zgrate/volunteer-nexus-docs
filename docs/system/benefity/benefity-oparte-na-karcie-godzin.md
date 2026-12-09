@@ -60,7 +60,7 @@ System mnoży godziny każdego etapu przez przelicznik tego etapu, sumuje wyniki
 
 Przykładowo, przeliczniki wynoszą 1,5 punktu za godzinę przed wydarzeniem, 1 punkt za godzinę w trakcie i 1 punkt za godzinę po nim. Osoba deklaruje 5, 20 i 2 godziny. Dostaje 7,5 + 20 + 2 = 29,5, czyli 29 punktów.
 
-Punkty z deklaracji są jednym ze źródeł punktów wolontariusza. Pozostałe źródła i sposób wydawania punktów opisują strony [Założenia systemu benefitów](zalozenia.md) i [Wybór benefitów](wybor-benefitow.md).
+Punkty z deklaracji są jednym ze źródeł punktów KC wolontariusza. Pozostałe źródła i sposób wydawania punktów opisuje strona [Punkty KC](punkty-kc.md).
 
 ## Pytania otwarte
 

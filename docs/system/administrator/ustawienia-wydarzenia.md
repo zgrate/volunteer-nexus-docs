@@ -97,10 +97,10 @@ Karta Godzin jest osobnym modułem wydarzenia, który wydarzenie włącza niezal
 Administrator ustawia:
 
 - listę benefitów i ich koszt w punktach,
+- listę grup benefitów – przy każdym sposobie przyznawania benefitów – z benefitami przypisanymi do każdej grupy i, opcjonalnie, punktami, które grupa daje, oraz to, czy osoby widzą listę grup (zob. [Wybór benefitów](../benefity/wybor-benefitow.md#grupy-benefitów)),
 - przy benefitach opartych na deklarowanym poziomie – listę poziomów benefitów, wspólną dla wydarzenia, z wymaganymi godzinami każdego poziomu,
 - przy benefitach opartych na deklarowanym poziomie – czy osoba deklaruje poziom dla każdego działu osobno, czy jeden dla całego wydarzenia; od tego zależy też, czy wymagane godziny dotyczą działu, czy całego wydarzenia,
 - przy benefitach opartych na deklarowanym poziomie – czy poziom daje stały zestaw benefitów, czy punkty,
-- przy benefitach opartych na deklarowanym poziomie – czy osoby widzą listę wszystkich poziomów,
 - przy benefitach opartych na karcie godzin – ile punktów daje zadeklarowana godzina przed wydarzeniem, w jego trakcie i po nim,
 - przy benefitach opartych na karcie godzin – największą liczbę godzin, jaką osoba może zadeklarować w każdym z tych trzech etapów,
 - przy benefitach opartych na karcie godzin – chwilę, w której kończy się etap „przed wydarzeniem”, i chwilę, w której zaczyna się etap „po wydarzeniu”,

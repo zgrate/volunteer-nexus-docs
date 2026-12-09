@@ -71,9 +71,10 @@ Słownik ma trzy części: pojęcia opisujące wydarzenie i wolontariuszy, któr
 | Zgoda na dłuższe przetwarzanie danych | Zgoda osoby na to, żeby system przechowywał jej dane także wtedy, gdy nie jest w żadnym wydarzeniu. Chroni konto przed wyłączeniem przez system. |
 | Anonimizacja | Usunięcie z systemu danych, które pozwalają rozpoznać osobę. Wyłącza konto osoby i usuwa jej aplikacje. |
 | Benefit | Korzyść przysługująca wolontariuszowi. To, które benefity przysługują, zależy od warunków, np. liczby wydarzeń lub przepracowanych godzin. |
-| Punkty | Miara, za którą wolontariusz wybiera benefity w wydarzeniu. |
+| Punkty KC | Waluta systemu benefitów: wolontariusz zbiera je w wydarzeniu z poziomu, z grupy benefitów, z zadeklarowanych godzin i z korekty punktów, a wydaje na benefity. Po pierwszym użyciu na stronie krótko: „punkty”. |
 | Stały zestaw benefitów | Benefity przypisane do poziomu benefitów, które osoba z tym poziomem dostaje wszystkie, bez wybierania za punkty. |
-| Korekta punktów | Punkty, które organizator dodaje albo odejmuje konkretnej osobie w wydarzeniu, poza punktami z poziomu i z deklaracji godzin. |
+| Korekta punktów | Punkty, które organizator dodaje albo odejmuje konkretnej osobie w wydarzeniu, poza punktami z poziomu, z grupy benefitów i z deklaracji godzin. |
+| Grupa benefitów | Zestaw osób w wydarzeniu, do którego przypisuje organizator. Grupa daje przypisanym osobom dostęp do benefitów przypisanych do tej grupy, a jeśli ma ustawione punkty – także punkty, np. żeby organizatorzy mieli zapewnioną liczbę punktów. Osoba należy w wydarzeniu najwyżej do jednej grupy. |
 | Prośba o zmianę deklaracji | Prośba wolontariusza do organizatora o zmianę zadeklarowanych godzin po akceptacji aplikacji, wysłana w systemie. |
 | Poziom benefitów | Jeden z poziomów zdefiniowanych z góry dla wydarzenia. Daje stały zestaw benefitów albo punkty, zależnie od ustawienia wydarzenia, i wyznacza wymagane godziny. Osoba deklaruje go w aplikacji wolontariackiej, gdy wydarzenie korzysta z benefitów opartych na deklarowanym poziomie; deklaruje go dla działu albo dla całego wydarzenia, zależnie od ustawienia wydarzenia. |
 | Benefity oparte na karcie godzin | Sposób przyznawania benefitów, w którym punkty wynikają z godzin zadeklarowanych przez wolontariusza. |

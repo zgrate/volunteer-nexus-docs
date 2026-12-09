@@ -79,7 +79,7 @@ Po wybraniu osoby zarządzający widzi jej dane zebrane w jednym miejscu. Przeds
 | Działy | Członkostwa osoby, jej oznaczenia, zespoły i notatki do członkostwa | [Działy i zespoły](dzialy-i-zespoly.md) |
 | Aplikacje | Aplikacje osoby w wydarzeniu i ich stan | [Rozpatrywanie aplikacji](rozpatrywanie-aplikacji.md) |
 | Umowy | Umowy osoby, ich stan i termin ważności | [Podpisywanie i weryfikacja umów](../dokumenty/podpisywanie-i-weryfikacja.md) |
-| Benefity i godziny | Godziny zadeklarowane i przepracowane, punkty, poziom i wybrane benefity | [Założenia systemu benefitów](../benefity/zalozenia.md) |
+| Benefity i godziny | Godziny zadeklarowane i przepracowane, punkty KC, poziom, grupa benefitów i wybrane benefity | [Założenia systemu benefitów](../benefity/zalozenia.md) |
 | Foxcons | Identyfikator Foxcons i dane rejestracji osoby pobrane z Foxcons | [Foxcons](../integracje-zewnetrzne/foxcons.md) |
 | Notatki o osobie | Notatka widoczna dla osoby i notatka wewnętrzna | [Notatki](notatki.md) |
 
@@ -103,7 +103,7 @@ Zarządzający zaznacza na liście wiele osób i wykonuje dla nich jedną czynno
 
 - wysyła wiadomość (zob. [Mailer](mailer.md)),
 - generuje dokument (zob. [Generowanie dokumentów](../dokumenty/generowanie-dokumentow.md)),
-- ustawia benefity, poziom albo punkty (zob. [Wybór benefitów](../benefity/wybor-benefitow.md)).
+- ustawia benefity, poziom, grupę benefitów albo punkty (zob. [Wybór benefitów](../benefity/wybor-benefitow.md)).
 
 ## Dodanie osoby do wydarzenia
 

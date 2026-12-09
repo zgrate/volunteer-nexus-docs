@@ -105,7 +105,7 @@ Serwer jest projektem Django (`backend/`) podzielonym na 12 aplikacji. Przedstaw
 | `events` | wydarzenia, uczestnictwo, działy, zespoły, członkostwa, aplikacje wolontariackie, grupy dostępu, Centrum informacji |
 | `agreements` | umowy, grupy umów, podpisujący, wersje plików |
 | `documents` | szablony dokumentów i generowanie dokumentów |
-| `benefits` | benefity, poziomy benefitów, wybór benefitów, godziny zadeklarowane i przepracowane |
+| `benefits` | benefity, grupy benefitów (w interfejsie „poziomy”), punkty KC, wybór benefitów, godziny zadeklarowane i przepracowane |
 | `shifts` | zmiany, stanowiska, przydziały, reguły, siatka godzin, ekrany Conops |
 | `dispatch_requests` | boty zgłoszeń i zgłoszenia dyspozytorskie |
 | `notifications` | powiadomienia w przeglądarce i przypomnienia o zmianach |

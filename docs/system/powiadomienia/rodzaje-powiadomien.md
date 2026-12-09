@@ -17,7 +17,7 @@ System wysyła osobie wiadomości z następujących obszarów:
 - zmiany – przydział do zmiany i jego anulowanie, potwierdzenie samodzielnego zapisu (powiadomienie w systemie), zmiana albo usunięcie zmiany, przydzielenie, odebranie i zakończenie zadania, przypomnienie o zmianie, decyzja o prośbie o rezygnację,
 - zmiany, dla operatora zmian – rezygnacja wolontariusza z przydziału (powiadomienie w systemie) i prośba o rezygnację (zob. [Rezygnacja i zamiana zmiany](../zmiany/rezygnacja-i-zamiana.md)),
 - umowy – prośba o podpis, przypomnienie, kolej na podpis, podpisanie przez wszystkich podpisujących, odrzucenie, odesłanie do poprawy i cofnięcie podpisu, dodanie umowy podpisanej poza systemem,
-- benefity – zmiana benefitów, poziomu benefitów, punktów albo zadeklarowanych godzin wprowadzona przez organizatora; czy powiadomienie wymienia, co organizator zmienił, ustala wydarzenie,
+- benefity – zmiana benefitów, poziomu benefitów, grupy benefitów, punktów KC albo zadeklarowanych godzin wprowadzona przez organizatora; czy powiadomienie wymienia, co organizator zmienił, ustala wydarzenie,
 - niedyspozycyjność – odrzucenie zgłoszenia, odrzucenie ponownego zgłoszenia, brak przyjazdu i wyjazdu po terminie zgłaszania,
 - niedyspozycyjność, dla operatora zmian – kolizja przyjazdu albo wyjazdu osoby z jej przydziałem oraz nowe zgłoszenie niedyspozycyjności, gdy operator włączył to powiadomienie w profilu (zob. [Niedyspozycyjność](../zmiany/niedyspozycyjnosc.md)),
 - zgłoszenia – przydzielenie do zgłoszenia i zdjęcie z niego, notatka dla wolontariuszy, nowa wiadomość od zgłaszającego, a dla dyspozytora nowe zgłoszenie, gdy ustawił bota zgłoszeń na ekranie Live (zob. [Dyspozytor](../zmiany/dyspozytor.md#powiadomienia)),

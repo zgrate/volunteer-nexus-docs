@@ -44,10 +44,10 @@ Sposoby przyznawania benefitów opisuje strona [Założenia systemu benefitów](
 
 Wolontariusz widzi:
 
-- punkty z poziomu, punkty z deklaracji godzin i korektę punktów,
+- punkty z poziomu, punkty z grupy benefitów, punkty z deklaracji godzin i korektę punktów,
 - sumę punktów, punkty wydane na benefity i punkty, które zostały mu do wydania.
 
-Sposób liczenia punktów opisuje strona [Założenia systemu benefitów](../benefity/zalozenia.md).
+Sposób liczenia i wydawania punktów KC opisuje strona [Punkty KC](../benefity/punkty-kc.md).
 
 ## Wybór benefitów
 
@@ -63,7 +63,11 @@ Zatwierdzenie wyboru zalicza krok „wybór benefitów” na liście kontrolnej 
 
 ## Poziom
 
-Wolontariusz widzi poziom, który zadeklarował w aplikacji albo który przypisał mu organizator, razem z opisem, wymaganymi godzinami oraz stałym zestawem benefitów albo liczbą punktów. Przy stałym zestawie nie wybiera benefitów – widzi zestaw swojego poziomu. Widzi też listę wszystkich poziomów wydarzenia, o ile wydarzenie jej nie ukryło. Zasady opisuje strona [Benefity oparte na deklarowanym poziomie](../benefity/benefity-oparte-na-deklarowanym-poziomie.md).
+Wolontariusz widzi poziom, który zadeklarował w aplikacji, razem z opisem, wymaganymi godzinami oraz stałym zestawem benefitów albo liczbą punktów. Przy stałym zestawie nie wybiera benefitów – widzi zestaw swojego poziomu. Zasady opisuje strona [Benefity oparte na deklarowanym poziomie](../benefity/benefity-oparte-na-deklarowanym-poziomie.md).
+
+## Grupa benefitów
+
+Wolontariusz widzi grupę benefitów, do której przypisał go organizator, z opisem i opisem wymagania. Widzi też listę grup wydarzenia, o ile wydarzenie jej nie ukryło. Zasady opisuje strona [Wybór benefitów](../benefity/wybor-benefitow.md#grupy-benefitów).
 
 ## Deklaracja godzin
 
