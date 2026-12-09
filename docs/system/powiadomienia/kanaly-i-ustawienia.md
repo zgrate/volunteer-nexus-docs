@@ -5,10 +5,6 @@ title: Kanały i ustawienia powiadomień
 
 # Kanały i ustawienia powiadomień
 
-:::warning[Szkic]
-Sekcje „Droga wiadomości” i „Skrzynka powiadomień” zostały przeniesione ze strony „Sposoby kontaktu”. Pozostałe zasady czekają na opisanie w sekcji „Do opisania”.
-:::
-
 Ta strona opisuje, którym kanałem system wysyła osobie wiadomość i gdzie osoba widzi wiadomości, które dostała. To, jakie wiadomości system wysyła, opisuje strona [Rodzaje powiadomień](rodzaje-powiadomien.md).
 
 ## Droga wiadomości
@@ -17,9 +13,11 @@ Osoba wybiera w profilu kanał powiadomień: e-mail albo Telegram. Telegram moż
 
 ```mermaid
 flowchart TD
-    A[System ma wiadomość dla osoby] --> B{Osoba wyłączyła ten rodzaj powiadomień?}
+    A[System ma wiadomość dla osoby] --> B{Wydarzenie albo osoba wyłączyły ten rodzaj powiadomień?}
     B -- tak --> C[Wiadomość nie jest wysyłana]
-    B -- nie --> D[Wysyłka kanałem wybranym przez osobę: e-mail albo Telegram]
+    B -- nie --> J{Powiadomienie w systemie?}
+    J -- tak --> K[Tylko skrzynka powiadomień]
+    J -- nie --> D[Wysyłka kanałem wybranym przez osobę: e-mail albo Telegram]
     D --> H{Udało się dostarczyć?}
     H -- nie --> I[Wysyłka e-mailem]
     H -- tak --> E{Powiadomienia na urządzenie włączone?}
@@ -30,36 +28,30 @@ flowchart TD
 
 *Rys. 1. Droga wiadomości od systemu do osoby*
 
+Gdy wydarzenie wyłączy rodzaj powiadomień, system nie wysyła tej wiadomości żadnym kanałem: e-mailem, na Telegramie ani jako powiadomienia na urządzenie (zob. [Ustawienia wydarzenia](../administrator/ustawienia-wydarzenia.md#powiadomienia)).
+
+Które powiadomienia przychodzą tylko do skrzynki powiadomień, opisuje strona [Rodzaje powiadomień](rodzaje-powiadomien.md#powiadomienia-w-systemie).
+
 Gdy wiadomości nie da się dostarczyć wybranym kanałem, np. osoba zablokowała bota na Telegramie, system wysyła ją e-mailem. E-mail jest zawsze ostatnią drogą dostarczenia.
 
-Kod logowania przychodzi kanałem wybranym przez osobę, tak jak inne wiadomości (zob. [Rejestracja i logowanie](../wolontariusz/rejestracja-i-logowanie.md#logowanie-kodem)). Kod potwierdzający adres e-mail w aplikacji wolontariackiej przychodzi zawsze e-mailem.
+Kod logowania przychodzi kanałem wybranym przez osobę, tak jak inne wiadomości (zob. [Rejestracja i logowanie](../wolontariusz/rejestracja-i-logowanie.md#logowanie-kodem)). Kod potwierdzający adres e-mail w aplikacji wolontariackiej i potwierdzenie wysłania aplikacji przychodzą zawsze e-mailem.
 
-Powiadomienie na urządzenie jest dodatkiem do wybranego kanału, a nie osobnym kanałem. Osoba włącza je osobno na każdym urządzeniu. Może to zrobić w przeglądarce; nie musi instalować systemu jako aplikacji. Powiadomienie po kliknięciu otwiera stronę systemu, której dotyczy.
+Powiadomienie na urządzenie jest dodatkiem do wybranego kanału, a nie osobnym kanałem. Osoba włącza je osobno na każdym urządzeniu. Może to zrobić w przeglądarce; nie musi instalować systemu jako aplikacji. Osoba może wysłać na urządzenie powiadomienie próbne. Powiadomienie po kliknięciu otwiera stronę systemu, której dotyczy.
+
+Każde powiadomienie ma tytuł adekwatny do treści, tak aby osoba wiedziała, czego dotyczy, bez otwierania wiadomości. Wiadomość jest w języku, który osoba wybrała w profilu (zob. [Profil wolontariusza](../wolontariusz/profil.md#język-i-ustawienia-lokalizacyjne)). Odnośnik z wiadomości otwiera konkretną stronę systemu; osoba niezalogowana najpierw się loguje.
 
 Wiadomość e-mail, której rodzaj da się wyłączyć, zawiera odnośnik do ustawień powiadomień.
 
+Wysyłający widzi, czy wiadomość została dostarczona i którym kanałem.
+
 ## Skrzynka powiadomień
 
-Skrzynka powiadomień pokazuje w systemie wiadomości wysłane do osoby wszystkimi kanałami, także te, których nie udało się dostarczyć. Osoba widzi w niej treść każdej wiadomości i to, czy ją przeczytała; licznik nieprzeczytanych wiadomości jest widoczny na każdej stronie.
-
-Każde powiadomienie ma tytuł adekwatny do treści, tak aby osoba wiedziała, czego dotyczy, bez otwierania wiadomości.
-
-Skrzynka nie pokazuje kodów logowania ani kodów potwierdzających.
+Skrzynka powiadomień pokazuje treść każdej wiadomości i to, czy osoba ją przeczytała; licznik nieprzeczytanych wiadomości jest widoczny na każdej stronie. Skrzynka pokazuje też powiadomienia w systemie, a nie pokazuje kodów logowania ani kodów potwierdzających.
 
 System przechowuje wiadomości w skrzynce 365 dni. Osoba może wcześniej usunąć te, które sama wybierze.
 
-## Do opisania
+## Pytania otwarte
 
-:::note[Do opisania]
-Zasady opisane dotąd na innych stronach:
-
-- wiadomość jest w języku osoby; język osoba wybiera przy rejestracji i może go zmienić w każdej chwili,
-- wysyłający widzi, czy wiadomość została dostarczona i którym kanałem,
-- wydarzenie może wyłączyć wybrany rodzaj wiadomości, np. o akceptacji albo o odrzuceniu aplikacji,
-- odnośnik z powiadomienia otwiera konkretną stronę systemu; osoba niezalogowana najpierw się loguje,
-- osoba może wysłać na urządzenie powiadomienie próbne,
-- rozłączenie Telegrama przywraca e-mail jako kanał powiadomień,
-- opcja „preferowany kanał” w Mailerze wysyła wiadomość kanałem wybranym przez osobę (zob. [Mailer](../organizator/mailer.md)).
-
-Źródła: [Rozpatrywanie aplikacji](../organizator/rozpatrywanie-aplikacji.md), [Rejestracja i logowanie](../wolontariusz/rejestracja-i-logowanie.md), [Sposoby kontaktu](../wolontariusz/sposoby-kontaktu.md).
-:::
+- TODO(pytanie): co system robi, gdy powiadomienia na urządzenie nie da się dostarczyć, np. urządzenie przestało je przyjmować – wyłącza je na tym urządzeniu i informuje osobę?
+- TODO(pytanie): czy usunięcie wiadomości ze skrzynki przez osobę usuwa też zapis wysyłki, który widzą wysyłający i administrator?
+- TODO(pytanie): czy kliknięcie powiadomienia na urządzenie oznacza wiadomość w skrzynce jako przeczytaną?

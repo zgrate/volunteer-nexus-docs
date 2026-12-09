@@ -51,7 +51,7 @@ Formularz prowadzi osobę przez kolejne kroki. Kroki przedstawia tabela 1.
 | Dane | Wydarzenie, adres e-mail, imię i nazwisko, nickname, kontakt na Telegramie | Osobie zalogowanej system podstawia dane z profilu; adres e-mail musi być adresem jej konta |
 | Działy | Jeden lub więcej działów, opcjonalnie zespoły w wybranych działach; przy kilku działach także ich kolejność | Dział, w którym osoba ma oczekującą lub zaakceptowaną aplikację, jest zablokowany |
 | Pytania | Odpowiedzi na pytania wydarzenia, wybranych działów i zespołów oraz opcjonalną notatkę do aplikacji | Pytania to pola niestandardowe |
-| Deklaracja godzin albo wybór poziomu | Godziny deklarowane osobno dla każdego wybranego działu albo poziom wybrany dla każdej aplikacji | Zależnie od systemu benefitów wydarzenia; kroku nie ma, gdy wydarzenie nie liczy godzin |
+| Deklaracja godzin albo wybór poziomu | Godziny deklarowane osobno dla każdego wybranego działu albo poziom wybrany dla każdego działu lub dla całego wydarzenia | Zależnie od sposobu przyznawania benefitów; kroku nie ma, gdy wydarzenie nie liczy godzin |
 | Podsumowanie | Zgodę RODO | Osoba sprawdza wszystkie odpowiedzi przed wysłaniem |
 
 *Tabela 1. Kroki formularza aplikacji*
@@ -72,12 +72,12 @@ Pytanie wspólne dla kilku wybranych działów pojawia się raz. Osobie zalogowa
 
 ### Deklaracja godzin i wybór poziomu
 
-W formularzu osoba określa, ile zamierza pracować. Wydarzenie może nie korzystać z deklaracji ani z liczenia godzin – wtedy formularz nie ma tego kroku. W pozostałych przypadkach wydarzenie korzysta z jednego z dwóch systemów:
+W formularzu osoba określa, ile zamierza pracować. Wydarzenie może nie korzystać z deklaracji ani z liczenia godzin – wtedy formularz nie ma tego kroku. W pozostałych przypadkach wydarzenie korzysta z jednego z dwóch sposobów przyznawania benefitów:
 
-- karta godzin – osoba deklaruje godziny osobno dla każdego działu, do którego aplikuje, w podziale na czas przed wydarzeniem, w jego trakcie i po nim; zasady opisuje strona [Benefity oparte na karcie godzin](../benefity/karta-godzin.md),
-- poziomy – osoba wybiera jeden z poziomów zdefiniowanych z góry; lista poziomów jest wspólna dla wydarzenia, a wybrany poziom jest przypisany do konkretnej aplikacji; zasady opisuje strona [Poziomy benefitów](../benefity/poziomy-benefitow.md).
+- benefity oparte na karcie godzin – osoba deklaruje godziny osobno dla każdego działu, do którego aplikuje, w podziale na czas przed wydarzeniem, w jego trakcie i po nim; zasady opisuje strona [Benefity oparte na karcie godzin](../benefity/benefity-oparte-na-karcie-godzin.md),
+- benefity oparte na poziomach – osoba wybiera jeden z poziomów zdefiniowanych z góry, osobno dla każdego działu albo jeden dla całego wydarzenia, zależnie od ustawienia wydarzenia; lista poziomów jest wspólna dla wydarzenia; zasady opisuje strona [Poziomy benefitów](../benefity/poziomy-benefitow.md).
 
-Po akceptacji aplikacji osoba nie zmienia już sama deklaracji ani poziomu.
+Po akceptacji aplikacji osoba nie zmienia już sama deklaracji ani poziomu. O zmianę deklaracji może poprosić w systemie (zob. [Benefity oparte na karcie godzin](../benefity/benefity-oparte-na-karcie-godzin.md#prośba-o-zmianę-deklaracji)).
 
 ## Wysłanie aplikacji
 

@@ -18,7 +18,7 @@ Profil wolontariusza to miejsce, w którym osoba widzi i zmienia swoje dane oraz
 - Akceptacja aplikacji wolontariackiej wpisuje odpowiedzi z aplikacji do profilu osoby w tym wydarzeniu i zastępuje te, które już tam były.
 - Osoba nie zmienia sama adresu e-mail konta. Zmienia go administrator.
 - Pełne korzystanie z systemu wymaga uzupełnionych danych podstawowych i ważnej zgody RODO.
-- Osoba sama decyduje, czy inni wolontariusze widzą jej adres e-mail i kontakt na Telegramie. Domyślnie ich nie widzą.
+- Osoba sama decyduje, czy inni wolontariusze widzą jej adres e-mail, kontakt na Telegramie i numer telefonu. Domyślnie ich nie widzą.
 - Osoba wybiera kanał powiadomień i język. System wysyła wiadomości tym kanałem i w tym języku.
 - Osoba widzi, na jakich urządzeniach jest zalogowana, i może wylogować pozostałe.
 - Notatki wewnętrznej o osobie, pisanej przez organizatorów, osoba nie widzi.
@@ -59,7 +59,7 @@ Części profilu przedstawia tabela 1.
 | Kontakt i powiadomienia | Połączenie z Telegramem, kanał powiadomień, udostępnianie kontaktu | Połączyć i rozłączyć Telegram, wybrać kanał, włączyć udostępnianie |
 | Język i ustawienia lokalizacyjne | Język interfejsu i wiadomości oraz format zapisu, np. daty | Zmienić język i format |
 | Sesje | Urządzenia, na których osoba jest zalogowana | Zakończyć wybraną sesję albo wszystkie poza bieżącą |
-| Zgody | Stan zgody RODO i zgody na dłuższe przetwarzanie danych | Wyrazić zgodę |
+| Zgody | Stan zgody na dłuższe przetwarzanie danych | Wyrazić zgodę |
 
 *Tabela 1. Części profilu*
 
@@ -106,7 +106,6 @@ Odpowiedź na pole wrażliwe profil pokazuje zasłoniętą; osoba odsłania ją 
 Lista kontrolna pokazuje, co osoba musi zrobić przed wydarzeniem, i jaką część już zrobiła. Wydarzenie wybiera, których kroków używa. Dostępne kroki zależą od modułów i wymagań wydarzenia: krok dotyczący umowy jest dostępny tylko wtedy, gdy wydarzenie wymaga umowy, a krok dotyczący benefitów tylko wtedy, gdy korzysta z benefitów. Lista może zawierać następujące kroki:
 
 - rejestracja na wydarzenie – osoba ma uczestnictwo,
-- zgoda RODO,
 - umowa wolontariacka – gdy wydarzenie jej wymaga,
 - identyfikator Foxcons,
 - członkostwo w co najmniej jednym dziale,
@@ -122,6 +121,8 @@ Osoba dodaje, zmienia i usuwa zdjęcie profilowe. Zdjęcie widzą zalogowani wol
 ## Kontakt i powiadomienia
 
 W profilu osoba ustawia, jak system i inni wolontariusze mogą się z nią kontaktować: łączy konto z Telegramem, wybiera kanał i rodzaje powiadomień, włącza powiadomienia na urządzenie, ustawia pory przypomnień o zmianie oraz decyduje o udostępnianiu kontaktu. Ustawienia te i to, kto widzi kontakt osoby, opisuje strona [Sposoby kontaktu](sposoby-kontaktu.md).
+
+Operator zmian może dodatkowo włączyć powiadomienie o każdym nowym zgłoszeniu niedyspozycyjności w swoim dziale (zob. [Niedyspozycyjność](../zmiany/niedyspozycyjnosc.md)).
 
 ## Język i ustawienia lokalizacyjne
 
@@ -141,6 +142,6 @@ Profil pokazuje też członkostwa osoby: działy, zespoły i to, który dział j
 
 ## Zgody
 
-Profil pokazuje, czy osoba ma ważną zgodę RODO. Dopóki jej nie ma, profil pokazuje formularz zgody. Razem ze zgodą RODO osoba decyduje o zgodzie na dłuższe przetwarzanie danych, która chroni konto przed wyłączeniem przez system. Zgody opisuje strona [Zgoda RODO](../rodo/zgoda-rodo.md).
+Profil nie pokazuje zgody RODO: skoro osoba korzysta z systemu, ma ważną zgodę. Profil pokazuje zgodę na dłuższe przetwarzanie danych, która chroni konto przed wyłączeniem przez system; dopóki osoba jej nie wyraziła, może to zrobić w profilu. Zgody opisuje strona [Zgoda RODO](../rodo/zgoda-rodo.md).
 
 Osoba nie pobiera sama swoich danych, nie wycofuje zgody i nie usuwa danych w profilu. Robi to administrator na jej prośbę (zob. [Anonimizacja i usuwanie danych](../rodo/anonimizacja-i-usuwanie.md)).

@@ -59,7 +59,7 @@ Nowy system uprawnień oparty na rolach jest jednym z najwyższych priorytetów 
 
 | Funkcja | Opis | Przegląd | Priorytet | Stan w v1 |
 | --- | --- | --- | --- | --- |
-| Wyciszenie na czas planowania | Wstrzymanie powiadomień, gdy planujący tworzy lub zmienia wiele przydziałów naraz. Tryb roboczy grafiku rozwiązuje ten sam problem. | 3.2 | P1 | nie sprawdzono |
+| Wyciszenie na czas planowania | Wstrzymanie powiadomień, gdy operator zmian tworzy lub zmienia wiele przydziałów naraz. Tryb roboczy grafiku rozwiązuje ten sam problem. | 3.2 | P1 | nie sprawdzono |
 | Aktualizacje na żywo | Ekrany odświeżają się po sygnale z serwera zamiast odpytywać go co kilka sekund. | 8.7 | P2 | brak; ekrany odpytują serwer |
 
 *Tabela 3. Powiadomienia*

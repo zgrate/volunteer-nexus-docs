@@ -11,6 +11,7 @@ Kolumna „Nie używamy” przeniesiona ze słownika.
 | Volunteer CRM | Volunteer Nexus | nazwa systemu |
 | niedostępność | niedyspozycyjność | w interfejsie występują oba warianty |
 | świadczenie | benefit | |
+| osoba zarządzająca zmianami (działu), planujący, organizator (przy planowaniu zmian) | operator zmian | osoba z uprawnieniem „zarządzanie zmianami działu” |
 
 ## Nazwy w kodzie
 
@@ -46,26 +47,60 @@ Kolumna „Nie używamy” przeniesiona ze słownika.
 | przydział | `ShiftAssignment` |
 | zastępstwo | `ShiftAssignment.replaces` |
 | obecność | `ShiftAssignment.attendance_status` |
+| rezygnacja z przydziału | w v1 anulowanie przydziału przez wolontariusza w `backend/shifts/views.py`, termin `Event.shift_self_unassign_closes_at` |
+| prośba o rezygnację | w v1 nie ma |
+| zamiana zmiany | w v1 nie ma |
+| powiadomienie w systemie | w v1 nie ma |
 | szablon reguł | `ShiftRuleTemplate`, `ShiftRuleGroup` |
 | sprawdzenie stałe | `ASSIGNMENT_RULE_ORDER` w `backend/shifts/rule_engine.py` |
 | pominięcie warunku | `ShiftAssignment.overridden`, `rule_overrides` |
 | samodzielny zapis | `ShiftPosition.self_assign_enabled` |
+| termin samodzielnego zapisu | `Event.shift_self_assign_closes_at` |
+| termin samodzielnego wypisania | `Event.shift_self_unassign_closes_at` |
+| eksport do kalendarza | w v1 nie ma |
+| zrealizowana deklaracja | do sprawdzenia |
+| przelicznik | `Event.declared_hours_before_rate`, `declared_hours_during_rate`, `declared_hours_after_rate` |
+| termin wyboru benefitów | `Event.benefit_selection_opens_at`, `benefit_selection_closes_at` |
+| termin wyłączenia | w v1 nie ma |
+| moduł wydarzenia | `Event.is_*_enabled`, `Event.is_*_enabled_admin_only` (`backend/events/models.py`) |
+| zakres uprawnienia | do sprawdzenia |
+| bot systemu | `AppSettings.telegram_bot_token`, `telegram_bot_username` (`backend/core/models.py`) |
 | operator zmian | `Department.shift_operators` |
 | godziny zaplanowane | `backend/shifts/hours.py` |
 | okno planowania zmian | `Event.shift_window()` |
 | ekran Conops | `ConopsScreen` |
 | niedyspozycyjność | `UserUnavailability` |
+| niedyspozycyjność pełna, warunkowa | `UserUnavailability.unavailability_type` (`full`, `conditional`) |
+| termin zgłaszania | `Event.unavailability_self_service_opens_at`, `unavailability_self_service_closes_at` |
 | przyjazd i wyjazd | `VolunteerArrivalDeparture` |
 | dyspozytor | `dispatch_requests` |
 | zgłoszenie | `DispatchRequest` |
 | umowa | `Agreement` |
 | grupa umów | `AgreementGroup` |
-| zgoda RODO | TODO: wskazać w kodzie |
+| zgoda RODO | `Agreement` z `type="gdpr_consent"` |
+| zgoda na dłuższe przetwarzanie danych | `Agreement` z `type="gdpr_permanent_processing"` |
+| podpisujący | `AgreementSigner` (w interfejsie v1: „sygnatariusz”) |
+| kolejka podpisów | `AgreementSigner.order` |
+| rodzaj podpisu | `Agreement.SignatureType` (`acceptance`, `physical`, `qualified`, `trusted_profile`, `other`) |
+| prośba o podpis | `Agreement.requested_at`, `requested_by` |
+| odesłanie do poprawy | `return_to_previous_signer` w `backend/agreements/services.py` |
+| cofnięcie podpisu | w v1 nie ma |
+| weryfikacja umowy | `Agreement.is_verified` |
+| zwolnienie z umowy | `AgreementGroupExemption` (w interfejsie v1: „Niewymagana”) |
+| zaświadczenie | w v1 `GeneratedDocument` bez umowy albo `Agreement`, której osoba nie podpisuje |
+| samodzielne generowanie | w v1 nie ma |
+| bot zgłoszeń | `DispatchBot` |
+| ekran Live | frontend, `/live` |
 | benefit | `Benefit` |
 | poziom benefitów | `EventBenefitLevel` |
 | Karta Godzin | `WorkedHoursEntry` |
 | przepracowane godziny | `WorkedHoursEntry` |
-| zadeklarowane godziny | `DeclaredHoursAssignment` |
+| zadeklarowane godziny | `VolunteerEventBenefits.declared_hours_before`, `_during`, `_after`; rozdział na działy przez organizatora: `DeclaredHoursAssignment` |
+| blokada deklaracji | `VolunteerEventBenefits.hours_declaration_locked` |
+| korekta punktów | `VolunteerEventBenefits.manual_points_adjustment` |
+| prośba o zmianę deklaracji | w v1 nie ma |
+| benefity oparte na karcie godzin | `Event.is_extended_hours_system_enabled` |
+| benefity oparte na poziomach | `EventBenefitLevel`; w v1 poziomy działają zawsze |
 | szablon dokumentu | `DocumentTemplate` |
 | wygenerowany dokument | `GeneratedDocument` |
 | notatka | `Note` |

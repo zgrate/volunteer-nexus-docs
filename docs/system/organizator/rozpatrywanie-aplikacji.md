@@ -78,7 +78,7 @@ Dane profilu są przypisane do wydarzenia, więc akceptacja nie zmienia odpowied
 
 Rozpatrujący widzi po decyzji, czy wiadomość została dostarczona i którym kanałem. Wybór kanału, język wiadomości i ich wyłączanie w wydarzeniu opisuje strona [Kanały i ustawienia powiadomień](../powiadomienia/kanaly-i-ustawienia.md).
 
-Akceptacja blokuje deklarację godzin albo poziom osoby – od tej chwili zmienia je tylko organizator.
+Akceptacja blokuje deklarację godzin albo poziom osoby – od tej chwili zmienia je tylko organizator. O zmianę deklaracji osoba może poprosić w systemie (zob. [Benefity oparte na karcie godzin](../benefity/benefity-oparte-na-karcie-godzin.md#prośba-o-zmianę-deklaracji)).
 
 Dodawanie osoby do działu bez aplikacji opisuje strona [Działy i zespoły](dzialy-i-zespoly.md).
 

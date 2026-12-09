@@ -9,13 +9,9 @@ Sposoby kontaktu to drogi, którymi system wysyła osobie wiadomości i którymi
 
 ## Założenia
 
-- Osoba ma trzy rodzaje danych kontaktowych: adres e-mail konta, kontakt na Telegramie i numer telefonu. Adres e-mail i kontakt na Telegramie są wymagane, numer telefonu nie.
-- System wysyła osobie wiadomości kanałem, który osoba wybrała, i w jej języku. Dotyczy to także kodu logowania.
-- Gdy wiadomości nie da się dostarczyć wybranym kanałem, system wysyła ją e-mailem.
-- Powiadomienie na urządzenie jest dodatkiem do wybranego kanału, a nie osobnym kanałem.
-- Osoba wybiera, o czym chce dostawać powiadomienia. Części wiadomości nie może wyłączyć.
-- Każdą wiadomość wysłaną do osoby system zapisuje. Osoba widzi swoje wiadomości w skrzynce powiadomień, bez względu na to, którym kanałem przyszły i czy udało się je dostarczyć.
-- System nie ma wewnętrznego komunikatora ani czatu. Wolontariusze kontaktują się ze sobą poza systemem, przez udostępniony adres e-mail albo Telegram.
+- Osoba wybiera w profilu kanał powiadomień, rodzaje powiadomień i przypomnienia o zmianie. Zasady wysyłki opisują strony [Kanały i ustawienia powiadomień](../powiadomienia/kanaly-i-ustawienia.md) i [Rodzaje powiadomień](../powiadomienia/rodzaje-powiadomien.md).
+- Osoba widzi wiadomości wysłane do niej w skrzynce powiadomień.
+- System nie ma wewnętrznego komunikatora ani czatu. Wolontariusze kontaktują się ze sobą poza systemem, przez udostępniony kontakt.
 - Inni wolontariusze nie widzą kontaktu osoby, dopóki sama go nie udostępni.
 - Organizatorzy działów osoby i administrator widzą jej adres e-mail zawsze.
 - Osoba nie zmienia sama adresu e-mail konta. Zmienia go administrator.
@@ -24,7 +20,7 @@ Sposoby kontaktu to drogi, którymi system wysyła osobie wiadomości i którymi
 
 Dane kontaktowe, kanał powiadomień i udostępnianie kontaktu są wspólne dla konta – osoba ustawia je raz i obowiązują we wszystkich wydarzeniach. Od wydarzenia zależy tylko to, kto widzi udostępniony kontakt: zalogowani wolontariusze tego wydarzenia, w którym osoba uczestniczy.
 
-Wydarzenie może wyłączyć wybrane rodzaje wiadomości, np. o decyzji w sprawie aplikacji (zob. [Kanały i ustawienia powiadomień](../powiadomienia/kanaly-i-ustawienia.md)).
+Wydarzenie może wyłączyć wybrane rodzaje wiadomości, np. o decyzji w sprawie aplikacji (zob. [Ustawienia wydarzenia](../administrator/ustawienia-wydarzenia.md#powiadomienia)).
 
 Wydarzenie podaje też własny adres e-mail do kontaktu. Widzi go każdy przy wyborze wydarzenia, także osoba bez konta.
 
@@ -40,18 +36,18 @@ Dane kontaktowe osoby przedstawia tabela 1.
 
 *Tabela 1. Dane kontaktowe osoby*
 
-Kontakt na Telegramie osoba podaje na dwa sposoby: wpisuje nazwę użytkownika albo łączy konto z Telegramem. Dopiero połączenie pozwala systemowi wysyłać jej wiadomości na Telegramie. Połączenie i to, co się dzieje, gdy osoba zablokuje bota systemu, opisuje strona [Telegram](../integracje-zewnetrzne/telegram.md).
+Połączenie konta z Telegramem i to, co się dzieje, gdy osoba zablokuje bota systemu, opisuje strona [Telegram](../integracje-zewnetrzne/telegram.md).
 
 ## Jak system kontaktuje się z osobą
 
 Osoba ustawia w profilu:
 
-- kanał powiadomień – e-mail albo Telegram; Telegram można wybrać dopiero po połączeniu konta,
+- kanał powiadomień – e-mail albo Telegram,
 - powiadomienia na urządzenie – włączane osobno na każdym urządzeniu, jako dodatek do wybranego kanału,
 - rodzaje powiadomień – o czym osoba chce dostawać wiadomości (zob. [Rodzaje powiadomień](../powiadomienia/rodzaje-powiadomien.md)),
-- przypomnienia o zmianie – ile czasu przed zmianą osoba chce dostać przypomnienie.
+- przypomnienia o zmianie – dowolna liczba przypomnień, dla każdego liczba minut przed zmianą (zob. [Przypomnienie o zmianie](../powiadomienia/rodzaje-powiadomien.md#przypomnienie-o-zmianie)).
 
-Wiadomość trafia do osoby wybranym kanałem, a gdy nie da się jej tak dostarczyć – e-mailem. Dotyczy to także kodu logowania. Drogę wiadomości opisuje strona [Kanały i ustawienia powiadomień](../powiadomienia/kanaly-i-ustawienia.md), a to, co system wysyła i czego osoba nie może wyłączyć – strona [Rodzaje powiadomień](../powiadomienia/rodzaje-powiadomien.md).
+Drogę wiadomości opisuje strona [Kanały i ustawienia powiadomień](../powiadomienia/kanaly-i-ustawienia.md), a to, co system wysyła i czego osoba nie może wyłączyć – strona [Rodzaje powiadomień](../powiadomienia/rodzaje-powiadomien.md).
 
 Wiadomości wysłane do osoby wszystkimi kanałami osoba widzi w skrzynce powiadomień (zob. [Skrzynka powiadomień](../powiadomienia/kanaly-i-ustawienia.md#skrzynka-powiadomień)).
 
@@ -59,7 +55,7 @@ Organizator może wysłać osobie wiadomość przez [Mailer](../organizator/mail
 
 ## Kto widzi kontakt osoby
 
-Osoba decyduje w profilu, czy udostępnia kontakt innym wolontariuszom – osobno adres e-mail, kontakt na Telegramie i numer telefonu. Domyślnie wszystkie są ukryte. Numer telefonu bez udostępnienia widzą tylko organizatorzy działów osoby, administrator oraz osoby, których rola daje uprawnienie do wglądu w dane wrażliwe albo konkretnie w numer telefonu. Kto co widzi, przedstawia tabela 2.
+Osoba decyduje w profilu, czy udostępnia kontakt innym wolontariuszom – osobno adres e-mail, kontakt na Telegramie i numer telefonu. Domyślnie wszystkie są ukryte. Kto co widzi, przedstawia tabela 2.
 
 | Kto patrzy | Co widzi |
 | --- | --- |
@@ -70,14 +66,21 @@ Osoba decyduje w profilu, czy udostępnia kontakt innym wolontariuszom – osobn
 
 *Tabela 2. Kto widzi dane kontaktowe osoby*
 
-Organizator albo koordynator, który udostępnił kontakt, jest osobą kontaktową działu: jego kontakt widać w formularzu aplikacji, żeby osoba mogła skontaktować się z działem, zanim zaaplikuje (zob. [Aplikacja wolontariacka](aplikacja.md)).
-
 ## Jak osoba kontaktuje się z innymi
 
 - Z innymi wolontariuszami – przez kontakt, który udostępnili, widoczny na liście wolontariuszy (zob. [Lista wolontariuszy](../organizator/lista-wolontariuszy.md)).
-- Z działem przed aplikacją – przez osoby kontaktowe widoczne w formularzu aplikacji.
+- Z działem przed aplikacją – przez osoby kontaktowe widoczne w formularzu aplikacji (zob. [Aplikacja wolontariacka](aplikacja.md)).
 - Z organizatorem – gdy chce zmienić dane podstawowe, których nie zmienia sama (zob. [Profil wolontariusza](profil.md)).
 - Z administratorem – gdy chce zmienić adres e-mail konta, pobrać swoje dane, wycofać zgodę albo usunąć dane.
 - Z dyspozytorem w trakcie wydarzenia – przez bota zgłoszeń na Telegramie: osoba opisuje sprawę, a odpowiedzi wracają do niej w tej samej rozmowie (zob. [Boty zgłoszeń](../zmiany/boty-zgloszen.md)).
 - Z członkami swojego działu – przez notatki działu, które czytają i dopisują jego członkowie (zob. [Notatki](../organizator/notatki.md)); notatka nie wysyła powiadomienia.
 - Z organizatorami wydarzenia przed założeniem konta – przez adres e-mail wydarzenia.
+
+## Pytania otwarte
+
+- TODO(pytanie): jak osoba kontaktuje się z administratorem, gdy chce zmienić adres e-mail konta albo skorzystać z praw RODO – przez adres e-mail wydarzenia, osobny adres administratora czy formularz w systemie?
+- TODO(pytanie): czy koordynator i lider widzą adres e-mail, kontakt na Telegramie i numer telefonu członków swojego działu lub zespołu bez udostępnienia, tak jak organizator działu?
+- TODO(pytanie): czy organizator albo koordynator może być osobą kontaktową działu bez udostępniania kontaktu wszystkim wolontariuszom wydarzenia? Dziś jedno ustawienie decyduje o obu.
+- TODO(pytanie): czy osoba zalogowana, która aplikuje do działu, widzi osoby kontaktowe tak samo jak osoba bez konta? Tabela 2 wymienia tylko osobę bez konta.
+- TODO(pytanie): co robi osoba, która nie ma konta na Telegramie, skoro kontakt na Telegramie jest wymagany?
+- TODO(pytanie): kto zmienia kontakt na Telegramie? Słownik przy pojęciu „Dane podstawowe” mówi, że osoba wpisuje je raz, a później zmienia je organizator; kontakt na Telegramie jest daną podstawową. Tabela 1 tej strony i strona „Profil wolontariusza” mówią, że zmienia go sama osoba. Czy kontakt na Telegramie jest wyjątkiem wśród danych podstawowych?

@@ -13,6 +13,10 @@ const config = {
   // format 'detect': pliki .md to zwykły Markdown (działają <https://…> i znaki < >), JSX tylko w .mdx
   markdown: {format: 'detect', mermaid: true, hooks: {onBrokenMarkdownLinks: 'throw'}},
   clientModules: ["./src/mermaid-fix.js"],
+  customFields: {
+    // Wątek komentarzy = ten adres + ścieżka strony, więc podgląd na żywo (inny port) pokazuje te same wątki co produkcja
+    commentsPageBase: process.env.DOCS_PUBLIC_URL || 'http://localhost:3200',
+  },
   themes: [
     '@docusaurus/theme-mermaid',
     [
@@ -31,6 +35,23 @@ const config = {
         theme: {customCss: './src/css/custom.css'},
       }),
     ],
+  ],
+  plugins: [
+    // npm start: przekazuje /comments/ do Remark42 (na produkcji robi to nginx; `build` pomija devServer)
+    () => ({
+      name: 'comments-dev-proxy',
+      configureWebpack: () => ({
+        devServer: {
+          proxy: [
+            {
+              context: ['/comments'],
+              target: process.env.REMARK42_PROXY || 'http://localhost:8080',
+              pathRewrite: {'^/comments': ''},
+            },
+          ],
+        },
+      }),
+    }),
   ],
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */

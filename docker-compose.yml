@@ -1,7 +1,53 @@
+name: nexus-docs
+
 services:
+  # Produkcja: zbudowana strona w nginx, który przekazuje też /comments/ do Remark42
   docs:
-    build: .
+    build:
+      context: .
+      args:
+        DOCS_PUBLIC_URL: ${DOCS_PUBLIC_URL:-}
     ports:
-      # 3200, żeby nie kolidować z podglądem na żywo (npm start, port 3100)
+      # 3200, żeby nie kolidować z podglądem na żywo (docs-dev albo npm start, port 3100)
       - "${DOCS_PORT:-3200}:80"
+    depends_on: [remark42]
     restart: unless-stopped
+
+  # Podgląd na żywo z hot reloadem podczas pisania: docker compose --profile dev up docs-dev
+  docs-dev:
+    profiles: [dev]
+    image: node:22-alpine
+    working_dir: /app
+    command: sh -c "npm install --no-audit --no-fund && npm start"
+    environment:
+      REMARK42_PROXY: http://remark42:8080
+      DOCS_PUBLIC_URL: ${DOCS_PUBLIC_URL:-}
+    volumes:
+      - ./:/app
+      # Osobne node_modules: natywne binaria z hosta (glibc) nie działają na alpine
+      - docs-dev-node_modules:/app/node_modules
+      # Własny .docusaurus: `npm run build` na hoście nie nadpisuje plików, z których kompiluje podgląd
+      - /app/.docusaurus
+    ports:
+      - "${DOCS_DEV_PORT:-3100}:3100"
+    depends_on: [remark42]
+
+  # Silnik komentarzy, dostępny tylko przez /comments/ na docs albo docs-dev
+  remark42:
+    image: ghcr.io/umputun/remark42:v1.18.0
+    environment:
+      REMARK_URL: ${REMARK42_URL:-http://localhost:3200/comments}
+      SITE: nexus-docs
+      SECRET: ${REMARK42_SECRET:?ustaw REMARK42_SECRET w doc-writer/.env}
+      AUTH_ANON: "true"
+      # Basic auth admin:hasło dla API admina (usuwanie komentarzy przez AI); puste = wyłączone. nginx blokuje je z zewnątrz
+      ADMIN_PASSWD: ${REMARK42_ADMIN_PASSWD:-}
+      # nginx i serwer deweloperski łączą się z sieci Dockera; tylko one mogą ustawiać nagłówki przekazania
+      TRUSTED_PROXY: 172.16.0.0/12
+    volumes:
+      - remark42-data:/srv/var
+    restart: unless-stopped
+
+volumes:
+  remark42-data:
+  docs-dev-node_modules:
